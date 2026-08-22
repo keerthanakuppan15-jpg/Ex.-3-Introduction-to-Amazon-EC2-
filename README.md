@@ -119,3 +119,5 @@ Screenshot 2: SSH Connection to Instance
 
 Screenshot 3: Instance Monitoring / Status
 <img width="1155" height="562" alt="Screenshot 2026-08-22 091415" src="https://github.com/user-attachments/assets/01abad01-fa94-4cd5-8a5c-e8d9f445f67a" />
+**RESULT:**
+This experiment provided hands-on experience with Amazon EC2 by demonstrating how to launch, connect, manage, and monitor a virtual server in AWS. It helped in understanding the concept of Infrastructure as a Service (IaaS) and how compute resources can be provisioned and controlled on demand in the cloud.
